@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build / render artifacts
+*.pdf
+*.tex
+*.debug.tex
+resume_preview*.png
+build/
+_ingest_tmp/
+
+# Editor / OS cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
